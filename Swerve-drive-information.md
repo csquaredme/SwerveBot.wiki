@@ -8,3 +8,7 @@ https://github.com/FrcTeam4919/Frankenbot2022/wiki
 
 # Papers
 https://www.chiefdelphi.com/t/paper-4-wheel-independent-drive-independent-steering-swerve/107383
+
+
+# Posts
+https://www.chiefdelphi.com/t/andymark-swerve-steer-modules/396145
