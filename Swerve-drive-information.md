@@ -12,3 +12,5 @@ https://www.chiefdelphi.com/t/paper-4-wheel-independent-drive-independent-steeri
 
 # Posts
 https://www.chiefdelphi.com/t/andymark-swerve-steer-modules/396145
+
+# Data/Variables needed 
