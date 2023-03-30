@@ -24,12 +24,13 @@ DriveTrain.java 25-30
 * ADIS16448_IMU m_imu
 
 
-# Data/Variables needed 
-* SwerveModule.java:22 kWheelRadius  // in Meters
+# Data/Variables needed
+## Robot Odometery
 * SwerveModule.java:23 kAngleEncoderResolution // 7 PPR for PG
 * SwerveModule.java:24 kDriveEncoderResolution // ???
 
-//Wheel positions relative to center of robot in Meters
+## Robot Kinematics: Wheel size and positions relative to center of robot in Meters
+* SwerveModule.java:22 kWheelRadius  // in Meters
 * DriveTrain.java:20  m_frontLeftLocation = new Translation2d(0.381, 0.381);
 * DriveTrain.java:21  m_frontRightLocation = new Translation2d(0.381, -0.381);
 * DriveTrain.java:22  m_backLeftLocation = new Translation2d(-0.381, 0.381);
