@@ -4,7 +4,7 @@
 * SwerveModule.java:24 kDriveEncoderResolution // ???
 
 ## Robot Kinematics: Wheel size and positions relative to center of robot in Meters
-Measure the width (W) distance length (L) between the wheels 
+Measure in meters the width (W) distance length (L) between the wheels 
 * SwerveModule.java:22 kWheelRadius  // in Meters
 * DriveTrain.java:20  m_frontLeftLocation = new Translation2d(0.381, 0.381);
 * DriveTrain.java:21  m_frontRightLocation = new Translation2d(0.381, -0.381);
